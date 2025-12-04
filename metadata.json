@@ -1,0 +1,5 @@
+{
+  "name": "Aurora Avatar",
+  "description": "A minimalist, interactive 3D-style avatar with ethereal lighting and mouse-tracking facial features, powered by Gemini for conversation.",
+  "requestFramePermissions": []
+}
